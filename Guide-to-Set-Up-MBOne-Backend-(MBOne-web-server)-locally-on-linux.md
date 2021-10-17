@@ -3,13 +3,13 @@ Although the MBOne web server (i.e. MBOne-Backend) runs in a serverless environm
 | Summary of Steps                          |
 | ------------------------------------------|
 | 1. [Install git](https://github.com/Multiplied-By-One/MBOne-Backend/wiki/Guide-to-Set-Up-MBOne-Backend-(MBOne-web-server)-locally-on-linux#Install-git)                            |
-| 2. Install nodejs and npm                 |
-| 3. Install build tools                    |
-| 4. Install sqlite3                        |
-| 5. Fork and clone multiplied-by-one (MBO) |
-| 6. MBO server configuration               |
-| 7. MBO server installation                |
-| 8. Running the MBO web server             |
+| 2. [Install nodejs and npm](https://github.com/Multiplied-By-One/MBOne-Backend/wiki/Guide-to-Set-Up-MBOne-Backend-(MBOne-web-server)-locally-on-linux#Install-nodejs-and-npm)                 |
+| 3. [Install build tools](https://github.com/Multiplied-By-One/MBOne-Backend/wiki/Guide-to-Set-Up-MBOne-Backend-(MBOne-web-server)-locally-on-linux#Install-build-tools)                    |
+| 4. [Install sqlite3](https://github.com/Multiplied-By-One/MBOne-Backend/wiki/Guide-to-Set-Up-MBOne-Backend-(MBOne-web-server)-locally-on-linux#Install-sqlite3)                        |
+| 5. [Fork and clone multiplied-by-one (MBO)](https://github.com/Multiplied-By-One/MBOne-Backend/wiki/Guide-to-Set-Up-MBOne-Backend-(MBOne-web-server)-locally-on-linux#Fork-and-clone-multiplied-by-one) |
+| 6. [MBO server configuration](https://github.com/Multiplied-By-One/MBOne-Backend/wiki/Guide-to-Set-Up-MBOne-Backend-(MBOne-web-server)-locally-on-linux#MBO-server-configuration)               |
+| 7. [MBO server installation](https://github.com/Multiplied-By-One/MBOne-Backend/wiki/Guide-to-Set-Up-MBOne-Backend-(MBOne-web-server)-locally-on-linux#MBO-server-installation)                |
+| 8. [Running the MBO web server](https://github.com/Multiplied-By-One/MBOne-Backend/wiki/Guide-to-Set-Up-MBOne-Backend-(MBOne-web-server)-locally-on-linux#Running-the-MBO-web-server)             |
 
 ## [Install git](#Install-git)
 1. Check whether git has been installed on your machine already:
