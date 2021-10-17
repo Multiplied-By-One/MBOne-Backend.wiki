@@ -84,7 +84,19 @@ To install sqlite3, following the instructions in the following tutorial:
    This means that you are in the master branch, as should be.
 
 ## MBO server configuration
+In the files .env and .env.localdev, replace the “[Insert Key here]” values in the fields GOOGLE_OAUTH_CLIENT_ID and GOOGLE_OAUTH_CLIENT_SECRET with the appropriate keys.  Please send a message to ??? to request for the google key and secret used for this project.
 
+## MBO server installation
+To install the MBO/backend-specific npm packages:
+
+```
+npm i
+npm run db:create
+```
+
+## Running the MBO web server
+
+`npm run start`
 
 
 
