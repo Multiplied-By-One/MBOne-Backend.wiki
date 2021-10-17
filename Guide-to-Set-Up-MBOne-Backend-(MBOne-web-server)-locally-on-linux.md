@@ -12,8 +12,6 @@ Although the MBOne web server (i.e. MBOne-Backend) runs in a serverless environm
 | 8. Running the MBO web server             |
 
 ## Install git
-
-***
 1. Check whether git has been installed on your machine already:
 
    `git –version`
@@ -41,8 +39,29 @@ For MBO web server to run properly, you are strongly advised to install **node 1
 ## Install build tools
 ***
 (Optional and applicable only to Debian/Ubuntu distribution) To compile and install native addons from npm, you may also need to install build tools:
+
 ```
 # use `sudo` on Ubuntu or run this as root on debian
 apt-get install -y build-essential
 ```
+
+## Install sqlite3
+***
+For the development environment, we are using sqlite3 for database storage.  Therefore you’ll need to install sqlite3 on your local machine when you are developing locally.
+
+To install sqlite3, following the instructions in the following tutorial:
+[https://www.servermania.com/kb/articles/install-sqlite/](https://www.servermania.com/kb/articles/install-sqlite/)
+
+## Fork and clone multiplied-by-one (MBO)
+***
+1. [Create a GitHub account](https://github.com/join) if you don't already have one.
+2. Go to [MBO/backend github repository](https://github.com/Multiplied-By-One/MBOne-Backend) and click on the “Fork” button.
+3. On your machine, open a command prompt or terminal window. Change to the directory that you want Habitica's codebase to be copied under.  For example, if you want to install the MBO backend repos under a directory called repos, then type
+
+`cd ~/repos`
+
+**Be sure to stay in this directory for the rest of the instructions.**
+4. 
+
+
 
