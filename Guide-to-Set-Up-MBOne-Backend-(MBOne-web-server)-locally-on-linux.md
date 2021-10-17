@@ -11,7 +11,7 @@ Although the MBOne web server (i.e. MBOne-Backend) runs in a serverless environm
 | 7. MBO server installation                |
 | 8. Running the MBO web server             |
 
-## Install git
+## [Install git](#Install-git)
 1. Check whether git has been installed on your machine already:
 
    `git –version`
@@ -51,11 +51,13 @@ To install sqlite3, following the instructions in the following tutorial:
 ## Fork and clone multiplied-by-one (MBO)
 1. [Create a GitHub account](https://github.com/join) if you don't already have one.
 2. Go to [MBO/backend github repository](https://github.com/Multiplied-By-One/MBOne-Backend) and click on the “Fork” button.
-3. On your machine, open a command prompt or terminal window. Change to the directory that you want the MBOne-Backend's codebase to be copied under.  For example, if you want to install the MBO backend repos under a directory called repos, then type
+3. On your machine, open a command prompt or terminal window. Change to the directory that you want the MBOne-Backend's codebase to be copied under.  
+   For example, if you want to install the MBO backend repos under a directory called repos, then type
 
-`cd ~/repos`
+   `cd ~/repos`
 
-**Be sure to stay in this directory for the rest of the instructions.**
+   **Be sure to stay in this directory for the rest of the instructions.**
+
 4. Clone your copy of MBOne-Backend's repository with the command below (replace <YourUsername> with your github username):
 
    `git clone https://github.com/<YourUsername>/MBOne-Backend.git`
