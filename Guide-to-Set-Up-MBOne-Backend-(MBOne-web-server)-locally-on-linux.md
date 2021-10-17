@@ -56,7 +56,7 @@ To install sqlite3, following the instructions in the following tutorial:
 ***
 1. [Create a GitHub account](https://github.com/join) if you don't already have one.
 2. Go to [MBO/backend github repository](https://github.com/Multiplied-By-One/MBOne-Backend) and click on the “Fork” button.
-3. On your machine, open a command prompt or terminal window. Change to the directory that you want Habitica's codebase to be copied under.  For example, if you want to install the MBO backend repos under a directory called repos, then type
+3. On your machine, open a command prompt or terminal window. Change to the directory that you want the MBOne-Backend's codebase to be copied under.  For example, if you want to install the MBO backend repos under a directory called repos, then type
 
 `cd ~/repos`
 
