@@ -68,15 +68,15 @@ To install sqlite3, following the instructions in the following tutorial:
 
 6. Configure git to sync your fork with MBO backend repository:
 
-   `git remote add upstream https://github.com/Multiplied-By-One/MBOne-Backend.git`
+   `git remote add upstream https://[your_github_personal_access_token]@github.com/Multiplied-By-One/MBOne-Backend.git`
 
 7. Type “git remote -v” and make sure that you see the following:
 
    ```
    origin	https://github.com/<YourUsername>/MBOne-Backend.git (fetch)
    origin	https://github.com/<YourUsername>/MBOne-Backend.git (push)
-   upstream	https://github.com/Multiplied-By-One/MBOne-Backend.git (fetch)
-   upstream	https://github.com/Multiplied-By-One/MBOne-Backend.git (push)
+   upstream	https://[your_github_personal_access_token]@github.com/Multiplied-By-One/MBOne-Backend.git (fetch)
+   upstream	https://[your_github_personal_access_token]@github.com/Multiplied-By-One/MBOne-Backend.git (push)
    ```
 
 8. Type "git branch".  You should see
